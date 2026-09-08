@@ -1,8 +1,8 @@
 class Gradlezilla < Formula
   desc "Zero-config, highly-optimized Dockerfiles for Android projects"
   homepage "https://github.com/kaijutools/gradlezilla"
-  url "https://github.com/kaijutools/gradlezilla/releases/download/v1.0.0/gradlezilla.zip"
-  sha256 "9e915777208c427083383dcc13b64db28cf54567c51f4afbb4768775fddbb495"
+  url "https://github.com/kaijutools/gradlezilla/releases/download/v1.1.0/gradlezilla.zip"
+  sha256 "591e4e9172b2aa2ec0f314bf3efc843458250d5029d54ba4239d1d81348cd19e"
   license "MIT"
 
   # Enforce that the user has Java installed to run your CLI
